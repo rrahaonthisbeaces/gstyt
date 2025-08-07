@@ -1,0 +1,17 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Disallow: /admin/
+Disallow: /private/
+Disallow: /config/
+Disallow: /login/
+Disallow: /register/
+Disallow: /static/
+Disallow: /*.map$
+Disallow: /api/
+Disallow: /hTx7Lk2Vc9Bn4Yq5Fs6Pm1Zr8Io3Xj0We7Ns3Rp6Ug2Kv9Om1Jh8Lt4Zy5Qb3Dn7Fr6
+Disallow: /qKn4Zj9Xt3Po6Mv8Ly1Rb5Fg7Wc2Ir0Ns6Jx3Te9Uh2Km5Yn8Vo1Lp4Xq7Bd3Ft6Gr5
+Disallow: /pWm5Qr8Yt2Ln6Vk1Xb9Io4Ns3Kj7Fe0Ru4Xp3Zy9Om6Vt2Lq5Jn8Ks1Bd7Fr3Hg5Tw6
+Disallow: /nKm1Zq7Yo4Tx3Lv9Pr6Ns5Fb2Jx8Wi0Ug2Te9Xo6Lr5Yp1Jn8Kv3Bd4Fs7Ht3Qw6Mj5
+Disallow: /zXp6Vo1Lm3Kj9Fb7Yq4Nr8Tw2Is5Wc0Te3Uv9Po6Xr2Ln5Jy8Kd1Fs7Bt3Qm6Hw5Ng4
+Disallow: /bNr5Xq9Lt4Yj2Po6Vm1Ks3Fb8Io7Wc0Te3Ur9Xn6Lq5Jp2Kd8Fs1Bt4Qy7Mw3Hg6Vo5
+Crawl-delay: 4
